@@ -1,0 +1,15 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wörterbuch der Rechtssprache</title><link rel="stylesheet" href="style.css"><meta name="theme-color" content="#10243f">
+<link rel="icon" href="crest.svg"><link rel="apple-touch-icon" href="crest180.png">
+<link rel="manifest" href="app.webmanifest"></head>
+<body><header><div class="wrap top"><button class="brand" onclick="home()" ><img width="44" height="44" alt="" src="crest.svg">Hukuk Almancası</button><nav><button class="active" onclick="home()" data-icon="book">Sözlük</button><button onclick="about()" aria-label="Hakkında" title="Hakkında" data-icon="info">Hakkında</button></nav></div></header>
+<section class="hero"><div class="intro">Almanca – Türkçe Hukuk Sözlüğü</div>
+<h1 lang="de">Wörterbuch <i>der</i> Rechtssprache</h1>
+<div id="anchor"><div id="dock"><form role="search"><span data-icon="search"></span><input id="q" role="combobox" aria-controls="suggest" aria-expanded="false" aria-autocomplete="list" spellcheck="false" enterkeyhint="search" aria-label="Terim ara" autocomplete="off" placeholder="Almanca veya Türkçe terim ara…"><kbd id="hint">/</kbd><button hidden type="button" id="clear" aria-label="Aramayı temizle" data-icon="close"></button><button class="go">Ara</button></form><div id="suggest" role="listbox" aria-label="Öneriler" hidden></div></div></div>
+</section>
+<main class="wrap"><div id="letters" aria-label="Harf seçimi"></div>
+<div class="bar"><h2 id="heading"></h2><span id="count" aria-live="polite"></span><div class="actions"><button id="random" data-icon="shuffle">Rastgele terim</button><button id="sort" data-icon="sort">A–Z</button></div></div>
+<div class="cols"><span>Deutsch</span><span>Türkçe</span></div><div id="list"></div><div id="pages"></div></main>
+<footer><span>Hukuk Almancası Sözlüğü · Senanur Keskin</span><button onclick="offline()">Çevrim dışı kullanım</button><button onclick="keys()">Kısayollar</button></footer>
+<div id="notice" role="status" hidden></div>
+<dialog aria-labelledby="title"><button class="close" aria-label="Kapat" onclick="this.parentNode.close()" data-icon="close"></button><div id="inside"></div></dialog>
+<script src="terms.js"></script><script src="search.js"></script><script src="app.js"></script></body></html>
